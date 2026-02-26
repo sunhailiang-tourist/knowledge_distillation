@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+*.pyzwzw
+huggingface_models/
+white_qwen2.5_0.5b_instruct_distilled_checkpoint/
+qwen2.5_0.5b_instruct_distilled_checkpoint/
