@@ -11,3 +11,4 @@ __pycache__/
 huggingface_models/
 white_qwen2.5_0.5b_instruct_distilled_checkpoint/
 qwen2.5_0.5b_instruct_distilled_checkpoint/
+.venv/
